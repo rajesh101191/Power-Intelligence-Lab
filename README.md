@@ -1,7 +1,7 @@
-![Power Intelligence Lab](assets/PIL_Banner.png)
+![Power Intelligence Lab](assets/PIL_Banner.png.png)
 
 <p align="center">
-  <img src="./assets/PIL_Banner.png" alt="Power Intelligence Lab" width="100%">
+  <img src="./assets/PIL_Banner.png.png" alt="Power Intelligence Lab" width="100%">
 </p>
 
 <p align="center">
