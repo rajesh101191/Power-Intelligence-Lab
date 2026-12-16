@@ -1,4 +1,4 @@
-<!-- Power Intelligence Lab Banner -->
+![Power Intelligence Lab](assets/PIL_Banner.png)
 
 <p align="center">
   <img src="./assets/PIL_Banner.png" alt="Power Intelligence Lab" width="100%">
